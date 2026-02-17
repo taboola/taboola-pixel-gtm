@@ -1,5 +1,7 @@
 homepage: "www.taboola.com",
 documentation: "https://help.taboola.com/hc/en-us/articles/360033655813-Implementing-the-Taboola-Pixel-Template-for-Google-Tag-Manager",
 versions:
+  - sha: ec3dc7025d1093427e05b25b448036955ffe5d26
+    changeNotes: Add opt-in support for automatically integrating with Google Consent Mode
   - sha: ef77b77825bb14032f10eaae0d2c32fe38b603da
     changeNotes: New indication ‘GTM’ to improve pixel performance in Taboola Ads platform
